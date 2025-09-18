@@ -13,3 +13,12 @@ The solution is a Docker Compose-based stack that orchestrates a data pipeline:
 3.  **Visualization (`Grafana`)**: A pre-configured dashboard provides rich, interactive visualizations of the collected data.
 
 This architecture is designed for high performance and easy deployment, capable of scaling to monitor a large number of POS systems efficiently. Configuration is externalized via YAML files for easy management of credentials and target systems.
+
+## Pre-Requisites
+
+This projects assumes the following Pre-Requsites
+
+ **You have Verifone Commander POS systems
+ **You have the user defined in credentials configured on the Commanders
+ **You have Network Connectivity from where PosProctor is running to your commanders (this is normally via the 'backoffice' port on your MNSP's firewall).
+ **You have a server to run PosProctor, this should be running Docker and have Docker-Compose available
