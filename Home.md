@@ -2,7 +2,7 @@
 
 ## Summary
 
-This project provides a scalable, containerized solution for monitoring the real-time operational status of POS systems. It ensures high availability of critical services by collecting, visualizing, and alerting on key health metrics, including Fuel Price Sign status and "REWARDS 2 GO" Loyalty FEP connectivity.
+This project provides a scalable, containerized solution for monitoring the real-time operational status of POS systems. It ensures high availability of critical services by collecting, visualizing, and alerting on key health metrics, including Fuel Price Sign status and (configurable) Loyalty FEP connectivity.
 
 ## Architecture & Technology
 
