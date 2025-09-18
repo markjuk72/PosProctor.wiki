@@ -16,9 +16,9 @@ This architecture is designed for high performance and easy deployment, capable 
 
 ## Pre-Requisites
 
-This projects assumes the following Pre-Requsites
+This projects assumes the following Pre-Requsites:
 
- **You have Verifone Commander POS systems
- **You have the user defined in credentials configured on the Commanders
- **You have Network Connectivity from where PosProctor is running to your commanders (this is normally via the 'backoffice' port on your MNSP's firewall).
- **You have a server to run PosProctor, this should be running Docker and have Docker-Compose available
+1.  **DYou have Verifone Commander POS systems
+2.  **DYou have the user defined in credentials configured on the Commanders
+3.  **DYou have Network Connectivity from where PosProctor is running to your commanders (this is normally via the 'backoffice' port on your MNSP's firewall).
+4.  **DYou have a server to run PosProctor, this should be running Docker and have Docker-Compose available
